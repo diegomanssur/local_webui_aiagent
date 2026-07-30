@@ -1,28 +1,14 @@
-#!/usr/bin/env python
-# coding: utf-8
-
 # ## Building a Web UI for Local AI Agent
 
 # ### Step 1: Install libraries
 
-# In[13]:
-
-
 # pip install streamlit pandas matplotlib seaborn langchain langchain-community - installed in terminal
-
 
 # ### Installing Ollama locally
 
-# In[14]:
-
-
-#!ollama pull mistral
-
+# ollama pull mistral
 
 # ### Step 2: Setting Up the UI and File Upload
-
-# In[ ]:
-
 
 import streamlit as st
 import pandas as pd
@@ -40,9 +26,6 @@ with st.sidebar:
 
 
 # ### Step 3: Complete Analysis Flow
-
-# In[ ]:
-
 
 if uploaded_file is not None:
     # Load dataset
@@ -62,9 +45,6 @@ if uploaded_file is not None:
 
 
 # ### Step 4: Running Full Analysis
-
-# In[37]:
-
 
 # Button to trigger full analysis
 if st.button("Generate Analysis Code & Insights"):
@@ -104,20 +84,6 @@ else:
     st.warning("Please upload a CSV file first.")
 
 
-# ### Step 5: Converting .ipynb into .py file
-
-# In[ ]:
-
-
-# converting .ipynb to .py to open with streamlit:  jupyter nbconvert --to script WebUIforLocalAIAgent.ipynb
-
-
-# ### Step 6: Running the Streamlit App
-
-# In[ ]:
-
+# ### Step 5: Running the Streamlit App
 
 # To run: python3 -m streamlit run WebUIforLocalAIAgent.py
-
-
-# 
